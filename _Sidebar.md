@@ -1,6 +1,6 @@
 #### INCEPTION
 * [Backlog del producto](Backlog-del-producto)
-* Mockup Navegable
+* [Mockup Navegable](https://www.figma.com/proto/An6qqkJpHcbO5nEKVGZKL1/VINYLS-MOBILE?node-id=7296%3A212&scaling=scale-down&page-id=0%3A1&starting-point-node-id=158%3A1136)
 #### SPRINT 1
 #### SPRINT 2
 #### SPRINT 3
