@@ -9,7 +9,7 @@
 #### [Reuniones Semanales](Reuniones-Semanales)
 * [Semana 1](Semana-1)
 * [Semana 2 - Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ls_campo10_uniandes_edu_co/EfCjfW1lpd9LtsbqkmhdvAQBEEG64Wj5WUQ6NfsLuE8fnQ?e=4bNG2s)
-* [Semana 3 - Video]()
+* [Semana 3 - Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ls_campo10_uniandes_edu_co/EShPred6-mZJn10XvSryFmYBQxY8-GrG8L6vLhn1T38OYw?e=Etwsdl)
 
 # Backend Heroku
 URL: https://backend-vynils-tsdl.herokuapp.com/
