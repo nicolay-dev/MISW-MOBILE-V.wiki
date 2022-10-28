@@ -1,3 +1,3 @@
 # Retrospectiva Inception 
 
-![Copy of Sailboat Retrospective by Johanna Torstensson](https://user-images.githubusercontent.com/91098062/198466062-db10dca2-199a-49e1-838b-02357dea0580.jpg)
+![Copy of Sailboat Retrospective by Johanna Torstensson (2)](https://user-images.githubusercontent.com/91098062/198468264-f2c0107a-5c54-4fee-8e61-b7886084d1e0.jpg)
