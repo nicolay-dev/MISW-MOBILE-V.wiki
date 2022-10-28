@@ -1,6 +1,7 @@
 #### INCEPTION
 * [Backlog del producto](Backlog-del-producto)
 * [Mockup Navegable](https://www.figma.com/proto/An6qqkJpHcbO5nEKVGZKL1/VINYLS-MOBILE?node-id=7296%3A212&scaling=scale-down&page-id=0%3A1&starting-point-node-id=158%3A1136)
+* [Retrospectiva - Inception](Retrospectiva-Inception)
 #### SPRINT 1
 #### SPRINT 2
 #### SPRINT 3
@@ -8,6 +9,7 @@
 #### [Reuniones Semanales](Reuniones-Semanales)
 * [Semana 1](Semana-1)
 * [Semana 2 - Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ls_campo10_uniandes_edu_co/EfCjfW1lpd9LtsbqkmhdvAQBEEG64Wj5WUQ6NfsLuE8fnQ?e=4bNG2s)
+* [Semana 3 - Video]()
 
 # Backend Heroku
 URL: https://backend-vynils-tsdl.herokuapp.com/
