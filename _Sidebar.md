@@ -1,8 +1,12 @@
 #### INCEPTION
 * [Backlog del producto](Backlog-del-producto)
 * [Mockup Navegable](https://www.figma.com/proto/An6qqkJpHcbO5nEKVGZKL1/VINYLS-MOBILE?node-id=7296%3A212&scaling=scale-down&page-id=0%3A1&starting-point-node-id=158%3A1136)
+* [Enlace a figma de los mockups](https://www.figma.com/file/An6qqkJpHcbO5nEKVGZKL1/VINYLS-MOBILE?node-id=0%3A1)
 * [Retrospectiva - Inception](Retrospectiva-Inception)
 #### SPRINT 1
+* (Diseño Arquitectónico de la App)[Diseno-Arquitectura]
+* (Estrategia de Prueba Sprint 1)[Estrategia-Prueba-1]
+
 #### SPRINT 2
 #### SPRINT 3
 
