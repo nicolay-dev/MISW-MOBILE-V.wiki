@@ -4,8 +4,8 @@
 * [Enlace a figma de los mockups](https://www.figma.com/file/An6qqkJpHcbO5nEKVGZKL1/VINYLS-MOBILE?node-id=0%3A1)
 * [Retrospectiva - Inception](Retrospectiva-Inception)
 #### SPRINT 1
-* (Diseño Arquitectónico de la App)[Diseno-Arquitectura]
-* (Estrategia de Prueba Sprint 1)[Estrategia-Prueba-1]
+* [Diseño Arquitectónico de la App](Diseno-Arquitectura)
+* [Estrategia de Prueba Sprint 1](Estrategia-Prueba-1)
 
 #### SPRINT 2
 #### SPRINT 3
