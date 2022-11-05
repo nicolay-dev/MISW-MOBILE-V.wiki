@@ -6,7 +6,7 @@
 #### SPRINT 1
 * [Diseño Arquitectónico de la App](Diseno-Arquitectura)
 * [Estrategia de Prueba Sprint 1](Estrategia-Prueba-1)
-* [Inventario de Prueba](https://uniandes-my.sharepoint.com/:x:/g/personal/ls_campo10_uniandes_edu_co/ERa4LsXtwA9BvuFEYExbWQ0BAkuTrV0htW3AOxK2f9wHqQ?e=rWKxBH)
+* [Inventario de Prueba](Inventario-Sprint-1)
 
 #### SPRINT 2
 #### SPRINT 3
