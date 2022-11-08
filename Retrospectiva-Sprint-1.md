@@ -1,0 +1,1 @@
+# Texto retrospectivo que describa el comportamiento del equipo respecto a lo planeado.
