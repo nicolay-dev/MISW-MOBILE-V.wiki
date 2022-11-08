@@ -1,0 +1,1 @@
+# Perfilar las historias de usuario para conocer el consumo de recursos en por lo menos 3 dispositivos (físicos) móviles diferentes
