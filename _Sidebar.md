@@ -4,17 +4,17 @@
 * [Enlace a figma de los mockups](https://www.figma.com/file/An6qqkJpHcbO5nEKVGZKL1/VINYLS-MOBILE?node-id=0%3A1)
 * [Retrospectiva - Inception](Retrospectiva-Inception)
 #### SPRINT 1
-* [Diseño Arquitectónico de la App](Diseno-Arquitectura)
-* [Estrategia de Prueba Sprint 1](Estrategia-Prueba-1)
-* [Inventario de Prueba](Inventario-Sprint-1)
-* [Retrospectiva - Sprint 1 - FALTANTE](Retrospectiva-Sprint-1)
-* [Gráfica de velocidad - Sprint 1 - FALTANTE](Grafica-Velocidad-Sprint-1)
+* [Diseño Arquitectónico de la App](Diseno-Arquitectura-Sprint-1)
+* [Estrategia de Prueba](Estrategia-Prueba-Sprint-1)
+* [Inventario de Pruebas](Inventario-Sprint-1)
+* [Retrospectiva - FALTANTE](Retrospectiva-Sprint-1)
+* [Gráfica de velocidad - FALTANTE](Grafica-Velocidad-Sprint-1)
 
 #### SPRINT 2
-* [Diseño Arquitectónico de la App - FALTANTE](Diseno-Arquitectura)
-* [Estrategia de Prueba Sprint 2 - FALTANTE](Estrategia-Prueba-2)
-* [Inventario de Prueba - FALTANTE](Inventario-Sprint-2)
-* [Micro-optimizaciones Sprint 2 - FALTANTE](Micro-Optimizaciones-Sprint-2)
+* [Diseño Arquitectónico de la App - FALTANTE](Diseno-Arquitectura-Sprint 2)
+* [Estrategia de Pruebas - FALTANTE](Estrategia-Prueba-Sprint-2)
+* [Inventario de Pruebas - FALTANTE](Inventario-Sprint-2)
+* [Micro-optimizaciones - FALTANTE](Micro-Optimizaciones-Sprint-2)
 * [Perfilamiento app - FALTANTE](Perfilamiento-Sprint-2)
 
 #### SPRINT 3
