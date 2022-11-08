@@ -1,0 +1,1 @@
+# Aplicar micro-optimizaciones. Para esto pueden usar el Lint de Android u otras herramientas que conozcan (Ej., SonarQube)
