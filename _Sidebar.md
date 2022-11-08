@@ -7,14 +7,14 @@
 * [Diseño Arquitectónico de la App](Diseno-Arquitectura)
 * [Estrategia de Prueba Sprint 1](Estrategia-Prueba-1)
 * [Inventario de Prueba](Inventario-Sprint-1)
-* [Retrospectiva - Sprint 1](Retrospectiva-Sprint-1)
-* [Gráfica de velocidad - Sprint 1](Grafica-velocidad-Sprint-1)
+* [Retrospectiva - Sprint 1 - FALTANTE](Retrospectiva-Sprint-1)
+* [Gráfica de velocidad - Sprint 1 - FALTANTE](Grafica-velocidad-Sprint-1)
 
 #### SPRINT 2
-* [Diseño Arquitectónico de la App](Diseno-Arquitectura)
-* [Estrategia de Prueba Sprint 2](Estrategia-Prueba-2)
-* [Inventario de Prueba](Inventario-Sprint-2)
-* [Micro-optimizaciones Sprint 2](micro-optimizaciones-Sprint-2)
+* [Diseño Arquitectónico de la App - FALTANTE](Diseno-Arquitectura)
+* [Estrategia de Prueba Sprint 2 - FALTANTE](Estrategia-Prueba-2)
+* [Inventario de Prueba - FALTANTE](Inventario-Sprint-2)
+* [Micro-optimizaciones Sprint 2 - FALTANTE](micro-optimizaciones-Sprint-2)
 * [Perfilamiento app](Perfilamiento-Sprint-2)
 
 #### SPRINT 3
