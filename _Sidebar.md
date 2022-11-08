@@ -15,7 +15,7 @@
 * [Estrategia de Prueba Sprint 2 - FALTANTE](Estrategia-Prueba-2)
 * [Inventario de Prueba - FALTANTE](Inventario-Sprint-2)
 * [Micro-optimizaciones Sprint 2 - FALTANTE](micro-optimizaciones-Sprint-2)
-* [Perfilamiento app](Perfilamiento-Sprint-2)
+* [Perfilamiento app - FALTANTE](Perfilamiento-Sprint-2)
 
 #### SPRINT 3
 
