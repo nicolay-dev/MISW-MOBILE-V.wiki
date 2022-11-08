@@ -8,7 +8,7 @@
 * [Estrategia de Prueba](Estrategia-Prueba-Sprint-1)
 * [Inventario de Pruebas](Inventario-Sprint-1)
 * [Retrospectiva - FALTANTE](Retrospectiva-Sprint-1)
-* [Gráfica de velocidad - FALTANTE](Grafica-Velocidad-Sprint-1)
+* [Gráfica de velocidad](Grafica-Velocidad-Sprint-1)
 
 #### SPRINT 2
 * [Diseño Arquitectónico de la App - FALTANTE](Diseno-Arquitectura-Sprint-2)
