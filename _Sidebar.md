@@ -11,7 +11,7 @@
 * [Gráfica de velocidad - FALTANTE](Grafica-Velocidad-Sprint-1)
 
 #### SPRINT 2
-* [Diseño Arquitectónico de la App - FALTANTE](Diseno-Arquitectura-Sprint 2)
+* [Diseño Arquitectónico de la App - FALTANTE](Diseno-Arquitectura-Sprint-2)
 * [Estrategia de Pruebas - FALTANTE](Estrategia-Prueba-Sprint-2)
 * [Inventario de Pruebas - FALTANTE](Inventario-Sprint-2)
 * [Micro-optimizaciones - FALTANTE](Micro-Optimizaciones-Sprint-2)
