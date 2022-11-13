@@ -5,7 +5,7 @@
 * [Retrospectiva - Inception](Retrospectiva-Inception)
 #### SPRINT 1
 * [Diseño Arquitectónico de la App](Diseno-Arquitectura)
-* [Estrategia de Prueba](Estrategia-Prueba-Sprint-1)
+* [Estrategia de Prueba](Estrategia-Prueba-1)
 * [Inventario de Pruebas](Inventario-Sprint-1)
 * [Retrospectiva - Sprint 1](Retrospectiva-Sprint-1)
 * [Gráfica de velocidad](Grafica-Velocidad-Sprint-1)
