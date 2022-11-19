@@ -16,6 +16,7 @@
 * [Inventario de Pruebas](Inventario-Sprint-2)
 * [Micro-optimizaciones](Micro-Optimizaciones-Sprint-2)
 * [Perfilamiento app ](Perfilamiento-Sprint-2)
+* [RELEASE SPRINT 2](https://github.com/nicolay-dev/MISW-MOBILE-V/releases/tag/v2.0)
 
 #### SPRINT 3
 
