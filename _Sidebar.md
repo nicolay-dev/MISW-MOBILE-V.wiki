@@ -12,7 +12,7 @@
 
 #### SPRINT 2
 * [Diseño Arquitectónico de la App ](Diseno-Arquitectura-Sprint-2)
-* [Estrategia de Pruebas ](Estrategia-Prueba-Sprint-2)
+* [Estrategia de Pruebas ](https://github.com/nicolay-dev/MISW-MOBILE-V/files/10048088/Estrategia.de.pruebas.-.Sprint.2.pdf)
 * [Inventario de Pruebas](Inventario-Sprint-2)
 * [Micro-optimizaciones](Micro-Optimizaciones-Sprint-2)
 * [Perfilamiento app ](Perfilamiento-Sprint-2)
