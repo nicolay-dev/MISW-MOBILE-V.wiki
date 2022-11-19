@@ -13,9 +13,9 @@
 #### SPRINT 2
 * [Diseño Arquitectónico de la App ](Diseno-Arquitectura-Sprint-2)
 * [Estrategia de Pruebas ](Estrategia-Prueba-Sprint-2)
-* [Inventario de Pruebas - FALTANTE](Inventario-Sprint-2)
+* [Inventario de Pruebas](Inventario-Sprint-2)
 * [Micro-optimizaciones](Micro-Optimizaciones-Sprint-2)
-* [Perfilamiento app - FALTANTE](Perfilamiento-Sprint-2)
+* [Perfilamiento app ](Perfilamiento-Sprint-2)
 
 #### SPRINT 3
 
