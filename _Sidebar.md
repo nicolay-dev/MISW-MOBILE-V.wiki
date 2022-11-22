@@ -28,7 +28,7 @@
 * [Semana 4 - Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ls_campo10_uniandes_edu_co/EcSQG9E_lBBFlYM9JQ3OrFYBTTYibl16Zi_sI3owqtlqjQ?e=egeZIk)
 * [Semana 5 - Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ls_campo10_uniandes_edu_co/EfD4Z-MVijBJsux3mdVOrPIBU21bqbAoCaNnyskYsA4USg?e=hEWKvl)
 * [Semana 6 - Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ls_campo10_uniandes_edu_co/EXG09GOdkS5BuTSaxCl5WnoBfCM-agajAOVM2ieHUSB2-g?e=D9SO70)
-* [Semana 7 - Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ls_campo10_uniandes_edu_co/EXG09GOdkS5BuTSaxCl5WnoBfCM-agajAOVM2ieHUSB2-g?e=D9SO70)
+* [Semana 7 - Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ls_campo10_uniandes_edu_co/ETbD1vx9JJ1BmI8oxeFpzEIBtqg412UHT_dz3eDr8yIrVQ?e=OONxYC)
 
 
 # Backend Heroku
