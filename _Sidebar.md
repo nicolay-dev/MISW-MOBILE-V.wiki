@@ -20,6 +20,13 @@
 * [Retrospectiva - Sprint 2](Retrospectiva-Sprint-2)
 
 #### SPRINT 3
+* [Diseño Arquitectónico de la App ](Diseno-Arquitectura-Sprint-3)
+* [Estrategia de Pruebas ](Estrategia-Prueba-3)
+* [Inventario de Pruebas](Inventario-Sprint-3)
+* [Micro-optimizaciones](Micro-Optimizaciones-Sprint-3)
+* [Perfilamiento app ](Perfilamiento-Sprint-3)
+* [RELEASE SPRINT 3]()
+* [Retrospectiva - Sprint 3](Retrospectiva-Sprint-3)
 
 #### [Reuniones Semanales](Reuniones-Semanales)
 * [Semana 1](Semana-1)
