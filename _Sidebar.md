@@ -39,7 +39,7 @@
 * [Semana 5 - Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ls_campo10_uniandes_edu_co/EfD4Z-MVijBJsux3mdVOrPIBU21bqbAoCaNnyskYsA4USg?e=hEWKvl)
 * [Semana 6 - Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ls_campo10_uniandes_edu_co/EXG09GOdkS5BuTSaxCl5WnoBfCM-agajAOVM2ieHUSB2-g?e=D9SO70)
 * [Semana 7 - Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ls_campo10_uniandes_edu_co/ETbD1vx9JJ1BmI8oxeFpzEIBtqg412UHT_dz3eDr8yIrVQ?e=OONxYC)
-*[Semana 8 - Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ls_campo10_uniandes_edu_co/EYNt7cbVw6FLsGo0F7j_T8sB2rX79898pmZ4x0xTSO2X4Q?e=ZNyF0r)
+* [Semana 8 - Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ls_campo10_uniandes_edu_co/EYNt7cbVw6FLsGo0F7j_T8sB2rX79898pmZ4x0xTSO2X4Q?e=ZNyF0r)
 
 # Backend Heroku
 URL: https://backend-vynils-tsdl.herokuapp.com/
