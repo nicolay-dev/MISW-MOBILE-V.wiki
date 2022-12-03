@@ -24,7 +24,7 @@
 * [Diseño Arquitectónico de la App ](Diseno-Arquitectura-Sprint-3)
 * [Estrategia de Pruebas ](https://github.com/nicolay-dev/MISW-MOBILE-V/files/10099158/Estrategia.de.pruebas.-.Sprint.3.pdf)
 * [Inventario de Pruebas - FALTANTE](Inventario-Sprint-3)
-* [Microoptimizaciones - FALTANTE](Micro-Optimizaciones-Sprint-3)
+* [Microoptimizaciones](Micro-Optimizaciones-Sprint-3)
 * [Revisión de accesibilidad- FALTANTE](Micro-Optimizaciones-Sprint-3)
 * [Análisis de desempeño Perfilamiento - FALTANTE](Perfilamiento-Sprint-3)
 * [Pruebas de Reconocimiento - FALTANTE](Pruebas-Reconocimiento-Sprint-3)
