@@ -20,3 +20,10 @@
 # Resultados de pruebas de reconocimiento Monkey
 
 ![Monkey Android_Mini](https://user-images.githubusercontent.com/53351667/205457653-94e55bf3-9347-47f1-b46a-1af2d5b753bf.png)
+
+# Conclusiones
+
+1. Las pruebas de reconocimiento vía Firebase proporcionan una interfaz con mayor información para el análisis de resultados. 
+2. Las pruebas de reconocimiento vía Monkey proporcionar una base de información en función de lo que se pueda observar meintras se ejecuta en el teléfono la prueba. Elementos como el rendimiento y la accesibilidad deben medirse con otras herramientas. 
+3. Las pruebas de reconocimiento vía monkey solo requieren el utilitario adb para ser ejecutadas, las pruebas vía Firebase requieren de una cuenta con tarjeta de crédito que impediran en ciertas ocaciones que los desarrolladores puedan ejecutar test con mayores resultados. 
+4. Las pruebas vía Firebase solo dependen de cargar el .apk, lo que lo hace muy sencillo de realizar. Mientras que Monkey requieren la instalación de dependencias y la compatibilidad de las mismas. 
