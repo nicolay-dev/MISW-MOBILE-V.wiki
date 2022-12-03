@@ -27,7 +27,7 @@
 * [Microoptimizaciones](Micro-Optimizaciones-Sprint-3)
 * [Revisión de accesibilidad](Revision-accesibilidad-Sprint-3)
 * [Análisis de desempeño Perfilamiento - FALTANTE](Perfilamiento-Sprint-3)
-* [Pruebas de Reconocimiento - FALTANTE](Pruebas-Reconocimiento-Sprint-3)
+* [Pruebas de Reconocimiento](Pruebas-Reconocimiento-Sprint-3)
 * [Gráfica de velocidad](Grafica-Velocidad-Sprint-3)
 * [RELEASE SPRINT 3 - FALTANTE]()
 * [Retrospectiva - Sprint 3 - FALTANTE](Retrospectiva-Sprint-3)
