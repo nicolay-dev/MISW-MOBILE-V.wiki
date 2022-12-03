@@ -2,7 +2,7 @@
 
 ## FrontEnd Kotlin
 
-![Arquitectura MOVIL drawio (5)](https://user-images.githubusercontent.com/91098062/204154853-1c14a547-fb51-46f8-aac4-eb2c6943fe03.png)
+![Arquitectura MOVIL drawio (6)](https://user-images.githubusercontent.com/91098062/205465370-9f0df5ff-7b9a-464c-b3a7-f85c5103947a.png)
 
 ## Backend 
 
