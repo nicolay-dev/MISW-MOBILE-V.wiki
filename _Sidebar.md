@@ -21,8 +21,8 @@
 * [Gráfica de velocidad](Grafica-Velocidad-Sprint-2)
 
 #### SPRINT 3
-* [Diseño Arquitectónico de la App ](Diseno-Arquitectura-Sprint-3)
-* [Estrategia de Pruebas ](https://github.com/nicolay-dev/MISW-MOBILE-V/files/10099158/Estrategia.de.pruebas.-.Sprint.3.pdf)
+* [Diseño Arquitectónico de la App](Diseno-Arquitectura-Sprint-3)
+* [Estrategia de Pruebas ](https://github.com/nicolay-dev-sp/MISW-MOBILE-V/files/10147500/Estrategia.de.pruebas.-.Sprint.3.pdf)
 * [Inventario de Pruebas](Inventario-Sprint-3)
 * [Microoptimizaciones](Micro-Optimizaciones-Sprint-3)
 * [Revisión de accesibilidad](Revision-accesibilidad-Sprint-3)
