@@ -12,7 +12,8 @@
 
 ## PERFILAMIENTO EN XIAOMI 21071135G (7.4 GB RAM -- SDK 31)
 
-![image](https://user-images.githubusercontent.com/53351667/202873913-e3ad67ed-8069-48e9-b7fb-9c35d6d2c3bc.png)
+![image](https://user-images.githubusercontent.com/53351667/205463792-8654b003-bdc0-45c3-b45d-f8be9c3d8e07.png)
+
 
 
 ## CONCLUSIONES
