@@ -5,10 +5,9 @@
 
 ![image](https://user-images.githubusercontent.com/91098062/205462992-6d097cf3-e1ee-440d-bb88-4e46ebb382d2.png)
 
-## PERFILAMIENTO EN HUAWEI JSN-L23 (3.8 GB RAM -- SDK 29)
+## PERFILAMIENTO EN SAMSUNG SM-A315G (3.8 GB RAM -- SDK 31)
 
-<img width="841" alt="image" src="https://user-images.githubusercontent.com/98698316/202873945-07918559-337c-42a7-b856-586b027e81e9.png">
-
+<img width="842" alt="image" src="https://user-images.githubusercontent.com/98698316/205464858-de446798-1365-4ef4-80e2-3cd0cd3167f7.png">
 
 ## PERFILAMIENTO EN XIAOMI 21071135G (7.4 GB RAM -- SDK 31)
 
