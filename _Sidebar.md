@@ -18,7 +18,7 @@
 * [Perfilamiento app ](Perfilamiento-Sprint-2)
 * [RELEASE SPRINT 2](https://github.com/nicolay-dev/MISW-MOBILE-V/releases/tag/v2.0)
 * [Retrospectiva - Sprint 2](Retrospectiva-Sprint-2)
-* [Gráfica de velocidad - FALTANTE](Grafica-Velocidad-Sprint-2)
+* [Gráfica de velocidad](Grafica-Velocidad-Sprint-2)
 
 #### SPRINT 3
 * [Diseño Arquitectónico de la App ](Diseno-Arquitectura-Sprint-3)
@@ -28,6 +28,7 @@
 * [Revisión de accesibilidad- FALTANTE](Micro-Optimizaciones-Sprint-3)
 * [Análisis de desempeño Perfilamiento - FALTANTE](Perfilamiento-Sprint-3)
 * [Pruebas de Reconocimiento - FALTANTE](Pruebas-Reconocimiento-Sprint-3)
+* [Gráfica de velocidad](Grafica-Velocidad-Sprint-3)
 * [RELEASE SPRINT 3 - FALTANTE]()
 * [Retrospectiva - Sprint 3 - FALTANTE](Retrospectiva-Sprint-3)
 
