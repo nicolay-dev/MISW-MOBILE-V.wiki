@@ -30,7 +30,7 @@
 * [Pruebas de Reconocimiento](Pruebas-Reconocimiento-Sprint-3)
 * [Gráfica de velocidad](Grafica-Velocidad-Sprint-3)
 * [RELEASE SPRINT 3 - FALTANTE]()
-* [Retrospectiva - Sprint 3 - FALTANTE](Retrospectiva-Sprint-3)
+* [Retrospectiva - Sprint 3](Retrospectiva-Sprint-3)
 
 
 #### [Reuniones Semanales](Reuniones-Semanales)
