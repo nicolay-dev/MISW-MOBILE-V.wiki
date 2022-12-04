@@ -29,7 +29,7 @@
 * [Análisis de desempeño Perfilamiento](Perfilamiento-Sprint-3)
 * [Pruebas de Reconocimiento](Pruebas-Reconocimiento-Sprint-3)
 * [Gráfica de velocidad](Grafica-Velocidad-Sprint-3)
-* [RELEASE SPRINT 3](Release-Sprint-3)
+* [RELEASE SPRINT 3](https://github.com/nicolay-dev-sp/MISW-MOBILE-V/releases/tag/v3.0)
 * [Retrospectiva - Sprint 3](Retrospectiva-Sprint-3)
 
 
